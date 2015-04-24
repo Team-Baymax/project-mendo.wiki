@@ -5,4 +5,4 @@ Resources
 
 [Build System Tutorial](http://joellongie.com/gulp-build-system-fundamentals/)
 
-[Backbone `View.remove` Override](http://stackoverflow.com/questions/14083724/backbone-remove-view-deletes-the-el)
+[Backbone `View.remove` Override in order to reserve the el](http://stackoverflow.com/questions/14083724/backbone-remove-view-deletes-the-el)
